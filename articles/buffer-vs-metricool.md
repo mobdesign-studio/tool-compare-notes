@@ -67,6 +67,8 @@ For a two-person team running a handful of accounts, Buffer Team is easy to pric
 
 Both tools offer a free plan, and Buffer offers a 14-day trial of its paid plans, so you can test the fit with your own accounts before paying.
 
+You can start with Metricool's free plan here: [Try Metricool free](https://i.mtr.cool/tool-compare-notes)
+
 ## Sources
 
 - Buffer pricing page, checked December 12, 2026: https://buffer.com/pricing

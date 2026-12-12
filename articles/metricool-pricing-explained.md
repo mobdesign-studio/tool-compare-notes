@@ -53,6 +53,8 @@ X (Twitter) is not included by default in any Metricool plan. It is available as
 - **Agency team with approvals and client access:** Advanced.
 - **More than 50 brands or white-label needs:** Custom, priced on request.
 
+You can start with Metricool's free plan here: [Try Metricool free](https://i.mtr.cool/tool-compare-notes)
+
 ## Sources
 
 - Metricool pricing explained (official), checked December 12, 2026: https://metricool.com/premium-vs-free-metricool-plans/

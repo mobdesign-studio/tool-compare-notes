@@ -69,7 +69,8 @@ def parse_frontmatter(text):
 def inline(s):
     s = html.escape(s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
-    s = re.sub(r"(https?://[^\s<]+)", r'<a href="\1" rel="nofollow noopener" target="_blank">\1</a>', s)
+    s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2" rel="sponsored nofollow noopener" target="_blank">\1</a>', s)
+    s = re.sub(r"(?<!href=\")(https?://[^\s<]+)", r'<a href="\1" rel="nofollow noopener" target="_blank">\1</a>', s)
     return s
 
 def md_to_html(md):
