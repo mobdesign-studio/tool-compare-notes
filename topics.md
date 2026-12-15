@@ -4,10 +4,10 @@
 
 - 2026-12-12 buffer-vs-metricool（比較）
 - 2026-12-12 metricool-pricing-explained（詳細）
+- 2026-12-15 buffer-pricing-explained（詳細）
 
 ## 候補（週2ジョブが上から選ぶ）
 
-- buffer-pricing-explained（詳細）
 - buffer-vs-later（比較）
 - later-pricing-explained（詳細）
 - metricool-vs-later（比較）
