@@ -116,6 +116,7 @@ def page(title, description, body, base_url, path):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} | {SITE_NAME}</title>
 <meta name="description" content="{html.escape(description)}">
+<meta name="google-site-verification" content="wZdlrHxqkEGWSD6FwuKsYYBWM9sbKOWSJCGxyrKMiUE">
 <link rel="canonical" href="{base_url}{path}">
 <style>{CSS}</style></head><body>
 <header class="site"><div class="wrap"><a class="logo" href="/">Tool<span>Compare</span> Notes</a>
