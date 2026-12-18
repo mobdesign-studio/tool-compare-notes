@@ -6,4 +6,5 @@
 
 | 日付 | 公開記事数 | Metricoolクリック | Metricool登録 | Metricool成果・報酬 | 検索表示・クリック | リンク状態 | 備考 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 | 3 | 0 | 0 | Paid Subscribers 0／Earnings $0／Balance $0 | 未確認（Search Console未接続） | Metricoolリンク2記事に掲載（Active links 1）、Buffer Pricingはアフィリンクなし | 初回実測（Metricool Affiliation program、Stats期間2026-11-16〜12-15）。ステータスMetricool Associate、表示紹介率は25%・1ユーザー上限$100。Zexel受け取り設定未実施 |
+| 2026-12-16 | 3 | 0 | 0 | Paid Subscribers 0／Earnings $0／Balance $0 | Search Console接続済み（同日登録・サイトマップ5ページ検出、未インデックス。表示・クリックは蓄積待ち） | Metricoolリンク2記事に掲載（Active links 1）、Buffer Pricingはアフィリンクなし | 初回実測（Metricool Affiliation program、Stats期間2026-11-16〜12-15）。ステータスMetricool Associate、表示紹介率は25%・1ユーザー上限$100。Zexel受け取り設定未実施 |
+| 2026-12-18 | 3（記事追加前。追加後は4） | 未確認（Metricoolログイン画面が表示され、ログイン済みでなかったため） | 未確認（同左） | 未確認（同左。Paid Subscribers／Earnings／Balanceも未確認） | 未確認（Search Consoleはログイン済みアカウントに対象プロパティへのアクセス権がなかったため。表示・クリック・順位・インデックス数・サイトマップ状況とも未確認、インデックス登録リクエスト未実施） | Metricoolリンク2記事に掲載、Buffer紹介リンクなし（Buffer Pricing記事はアフィリンクなし） | 金曜チェック。自分のアフィリエイトリンクはクリックしていない。未実施の登録事項：Bufferアフィ申請、Zexel登録・受け取り設定（登録はmob判断） |

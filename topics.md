@@ -5,12 +5,12 @@
 - 2026-12-12 buffer-vs-metricool（比較）
 - 2026-12-12 metricool-pricing-explained（詳細）
 - 2026-12-15 buffer-pricing-explained（詳細）
+- 2026-12-18 metricool-vs-later（比較）
 
 ## 候補（週2ジョブが上から選ぶ）
 
 - buffer-vs-later（比較）
 - later-pricing-explained（詳細）
-- metricool-vs-later（比較）
 - koala-ai-pricing-explained（詳細）
 - copy-ai-vs-koala-ai（比較、Copy.ai公式条件の再確認が先）
 - elevenlabs-pricing-explained（詳細）
@@ -38,6 +38,6 @@
 - 新規ツールは紹介プログラム確認が先
 
 ### 前提の整備（拡張と並行）
-- Search Console接続（検索表示・クリックが見えないと、増やした記事の当たり外れが判定できない）
+- Search Console接続済み（2026-12-16、URLプレフィックス・HTMLタグ確認、サイトマップ送信済み・5ページ検出。トップとMetricool料金記事はインデックス登録リクエスト済み、Buffer vs Metricoolと比較・Buffer料金記事は割り当て超過で明日以降再試行）
 - Bufferアフィ申請（未実施。Buffer記事2本が収益リンクなし）
 - まとめ記事から個別記事へ内部リンクを張り、クラスターとして回す
