@@ -31,10 +31,10 @@ mob決定（2026-12-12）：今日中に実装、週2ペース更新、完全自
 - 紹介する場所（サイト・SNS）をASP／プログラムに登録していない状態でリンクを貼らない。プレゼントと引き換えにクリック・申し込みをお願いしない。根拠のないランキングや、他商品を不当に悪く見せる比較をしない（2026-12-21 @fx123fxl公開前チェック9項目から差分のみ）
 - 本体（mobdesign）のコード・ドメイン・計測IDを使わない
 
-## 現在の状態（2026-12-22）
+## 現在の状態（2026-12-25）
 
 - 公開済み：https://tool-compare-notes.netlify.app/ （別リポジトリ tool-compare-notes、別Netlifyサイト。mobdesign-studio.com とは別で、課金・ドメイン購入なし）
-- 記事6本（Buffer vs Metricool／Metricool Pricing Explained／Buffer Pricing Explained／Metricool vs Later／Shopify配送設定／Buffer vs Later）公開中。Metricool紹介リンク https://i.mtr.cool/tool-compare-notes は3本に掲載。Buffer vs LaterはBuffer・Laterとも紹介リンク未発行のためリンクなし（開示文に明記）。2026-12-16実測はクリック0・登録0・成果0・報酬$0、表示紹介率は25%・1ユーザー上限$100。2026-12-18再確認でクリック0・登録0・成果0・報酬$0、検索表示0・クリック0
+- 記事7本（Buffer vs Metricool／Metricool Pricing Explained／Buffer Pricing Explained／Metricool vs Later／Shopify配送設定／Buffer vs Later／Later Pricing Explained）公開中。Metricool紹介リンク https://i.mtr.cool/tool-compare-notes は3本に掲載。Buffer vs LaterとLater Pricing Explainedは紹介リンク未発行のためリンクなし（開示文に明記）。2026-12-16実測はクリック0・登録0・成果0・報酬$0、表示紹介率は25%・1ユーザー上限$100。2026-12-18再確認でクリック0・登録0・成果0・報酬$0、検索表示0・クリック0
 - Search Console接続済み（2026-12-16、サイトマップ5ページ検出）。トップとMetricool料金記事はインデックス登録リクエスト済み。2026-12-18はブラウザのログイン済みGoogleアカウントに対象プロパティへのアクセス権がなく、表示・クリック・順位・インデックス状況は未確認で、未インデックス記事への登録リクエストも未実施（次回、アクセスできるアカウントで再試行）
 - 週2更新ジョブ稼働中（火・金）。記事追加から公開まで自動。数字チェックは月1回（毎月第1金曜）
 - 未実施：Bufferアフィ申請（Buffer記事2本に収益リンクなし）、Zexel登録と受け取り設定（銀行振込またはPayPal可、最低支払額$200。報酬が近づいてからでよい）。登録はmob判断。詳細は `registration-list.md`
